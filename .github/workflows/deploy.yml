@@ -2,7 +2,7 @@ name: deploy site
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.repository == 'AK-deploy/lienline' && github.ref == 'refs/heads/main'
+    if: github.repository == 'AK-deploy/lienline' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
